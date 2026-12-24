@@ -30,6 +30,6 @@ permissions:
 
 jobs:
   release:
-    uses: jsvolos63/vendor-cli/.github/workflows/release.yml@df716ce2579aadc773215f87a184f2636283088d # v0.23.0
+    uses: jsvolos63/vendor-cli/.github/workflows/release.yml@f71f1713e7adafd83598d153e93d6e58cfa6375f # v0.24.0
     with:
       title: '@jfs/fetch-kit'
