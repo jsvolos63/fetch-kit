@@ -31,7 +31,7 @@
     "kit-pins:bump": "jfs-bump-kit-pins"
   },
   "dependencies": {
-    "@jfs/vendor-cli": "github:jsvolos63/vendor-cli#dac49184f6833dbf140a82995a89d0447cf1a2ff"
+    "@jfs/vendor-cli": "github:jsvolos63/vendor-cli#af36875102d54183ba0ae5f1998cdc70ea934753"
   },
   "keywords": [
     "fetch",
